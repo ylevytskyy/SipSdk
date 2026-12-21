@@ -1,0 +1,50 @@
+# Xcode build products
+build/
+DerivedData/
+*.xcarchive/
+*.ipa
+*.dSYM
+*.dSYM.zip
+
+# Xcode user-specific state
+xcuserdata/
+*.xcuserstate
+*.xccheckout
+*.moved-aside
+*.hmap
+
+# CocoaPods generated files
+Pods/
+
+# SwiftPM build products
+.build/
+.build-asan/
+platforms/desktop/prebuilt/
+
+# macOS
+.DS_Store
+
+# Editor / local tooling
+.idea/
+.vscode/
+SipSdk/SipCredentials.plist
+.env
+specs/*/evidence/
+platforms/web/test/evidence/
+
+# .NET / C# build products
+**/bin/
+**/obj/
+
+# Windows prebuilts
+platforms/windows/prebuilt/
+
+# Android ABI prebuilts (prebuilt/include/ stays tracked)
+platforms/android/sipsdk/prebuilt/arm64-v8a
+platforms/android/sipsdk/prebuilt/armeabi-v7a
+platforms/android/sipsdk/prebuilt/x86_64
+
+# Local workspace runtime state and debug logs
+.workspace/
+.logs/
+docker/asterisk/keys/
